@@ -1,0 +1,54 @@
+[gd_scene load_steps=11 format=2]
+
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/bottled_honey/puddle/honey_puddle.gd" type="Script" id=1]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/materials/honey/honey_puddle.tres" type="Material" id=2]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/materials/honey/honey_outline.tres" type="Material" id=3]
+[ext_resource path="res://entities/gpe/puddle/puddle_0.png" type="Texture" id=4]
+[ext_resource path="res://entities/gpe/puddle/puddle_1.png" type="Texture" id=5]
+[ext_resource path="res://entities/gpe/puddle/puddle_2.png" type="Texture" id=6]
+[ext_resource path="res://entities/gpe/puddle/puddle_outline_0.png" type="Texture" id=7]
+[ext_resource path="res://entities/gpe/puddle/puddle_outline_1.png" type="Texture" id=8]
+[ext_resource path="res://entities/gpe/puddle/puddle_outline_2.png" type="Texture" id=9]
+
+[sub_resource type="CircleShape2D" id=1]
+radius = 40.0
+
+[node name="HoneyPuddle" type="Area2D"]
+scale = Vector2( 1, 0.7 )
+collision_layer = 0
+collision_mask = 4
+monitorable = false
+script = ExtResource( 1 )
+puddle_sprites = [ ExtResource( 4 ), ExtResource( 5 ), ExtResource( 6 ) ]
+puddle_sprites_outline = [ ExtResource( 7 ), ExtResource( 8 ), ExtResource( 9 ) ]
+effect_color = Color( 1, 0.705882, 0.345098, 1 )
+
+[node name="Sprite" type="Sprite" parent="."]
+unique_name_in_owner = true
+material = ExtResource( 2 )
+texture = ExtResource( 4 )
+
+[node name="outline_sprite" type="Sprite" parent="Sprite"]
+modulate = Color( 0.74902, 0.317647, 0, 0.568627 )
+material = ExtResource( 3 )
+texture = ExtResource( 7 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource( 1 )
+
+[node name="Tween" type="Tween" parent="."]
+
+[node name="LifetimeTimer" type="Timer" parent="."]
+unique_name_in_owner = true
+one_shot = true
+
+[node name="DespawnTimer" type="Timer" parent="."]
+unique_name_in_owner = true
+one_shot = true
+
+[node name="CheckTimer" type="Timer" parent="."]
+process_mode = 0
+
+[connection signal="timeout" from="LifetimeTimer" to="." method="_on_LifetimeTimer_timeout"]
+[connection signal="timeout" from="DespawnTimer" to="." method="_on_DespawnTimer_timeout"]
+[connection signal="timeout" from="CheckTimer" to="." method="_on_CheckTimer_timeout"]

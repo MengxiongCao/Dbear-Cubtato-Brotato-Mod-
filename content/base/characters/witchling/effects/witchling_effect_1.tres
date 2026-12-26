@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/shared/effects/item_stat_gain_effect.gd" type="Script" id=1]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/characters/witchling/feedback/magic_girl_pos_icon.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+key = "explosion_size"
+text_key = "EFFECT_GAIN_STAT_FOR_EQUIPPED_ITEM_WITH_STAT"
+value = 5
+custom_key = "gain_stat_for_equipped_item_with_stat"
+storage_method = 1
+effect_sign = 3
+custom_args = [  ]
+key2 = "stat_elemental_damage"
+value2 = 0
+pos_icon = ExtResource( 2 )

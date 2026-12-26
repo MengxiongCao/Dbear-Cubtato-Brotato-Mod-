@@ -1,0 +1,19 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/shared/effects/leg_tint/leg_tint.gd" type="Script" id=1]
+
+[sub_resource type="Gradient" id=1]
+colors = PoolColorArray( 0.96, 0.65, 0.29, 1, 0.48, 0.22, 0.12, 1 )
+
+[resource]
+script = ExtResource( 1 )
+key = "cubtato_leg_tint"
+text_key = "[EMPTY]"
+value = 0
+custom_key = ""
+storage_method = 0
+effect_sign = 2
+custom_args = [  ]
+registration_type = 3
+arg_gradients = [  ]
+gradient = SubResource( 1 )

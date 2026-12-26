@@ -1,0 +1,49 @@
+[gd_resource type="Resource" load_steps=10 format=2]
+
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/characters/witchling/effects/witchling_fortune_effect.gd" type="Script" id=1]
+[ext_resource path="res://items/global/custom_arg.gd" type="Script" id=2]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/characters/witchling/feedback/witchling_bubble.tscn" type="PackedScene" id=3]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/characters/witchling/starfall_projectile/starfall_projectile_stats.tres" type="Resource" id=4]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/characters/witchling/feedback/witchling_smoke.tscn" type="PackedScene" id=5]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/characters/witchling/starfall_projectile/starfall_explosion_effect.tres" type="Resource" id=6]
+
+[sub_resource type="Gradient" id=3]
+offsets = PoolRealArray( 0, 0.166667, 0.333333, 0.5, 0.666667, 0.833333, 1 )
+colors = PoolColorArray( 1, 0.48, 0.65, 1, 1, 0.72, 0.4, 1, 1, 0.93, 0.42, 1, 0.5, 0.94, 0.6, 1, 0.44, 0.9, 1, 1, 0.68, 0.65, 1, 1, 1, 0.58, 0.92, 1 )
+
+[sub_resource type="Resource" id=1]
+script = ExtResource( 2 )
+arg_index = 0
+arg_sign = 0
+arg_value = 0
+arg_format = 0
+arg_key = ""
+
+[sub_resource type="Resource" id=2]
+script = ExtResource( 2 )
+arg_index = 1
+arg_sign = 1
+arg_value = 0
+arg_format = 0
+arg_key = ""
+
+[resource]
+script = ExtResource( 1 )
+key = "stat_elemental_damage"
+text_key = "EFFECT_CUBTATO_WITCHLING_FORTUNE"
+value = 6
+custom_key = "cubtato_witchling_fortune"
+storage_method = 0
+effect_sign = 2
+custom_args = [ SubResource( 1 ), SubResource( 2 ) ]
+registration_type = 3
+arg_gradients = [ [ null, false ], [ null, false ], [ SubResource( 3 ), true ], [ SubResource( 3 ), true ] ]
+value2 = 12
+star_count = 1
+star_scaling = 10.0
+max_star_count = 9
+tracking_key = "character_cubtato_little_witch"
+feedback_scene = ExtResource( 3 )
+star_stats = ExtResource( 4 )
+star_explosion_effect = ExtResource( 6 )
+smoke_scene = ExtResource( 5 )

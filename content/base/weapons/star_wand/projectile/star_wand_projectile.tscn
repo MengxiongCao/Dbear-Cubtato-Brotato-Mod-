@@ -1,0 +1,262 @@
+[gd_scene load_steps=12 format=2]
+
+[ext_resource path="res://projectiles/player_projectile.tscn" type="PackedScene" id=1]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/star_wand/projectile/star_wand_projectile.gd" type="Script" id=2]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/materials/star_particles/cubtato_particle_star.png" type="Texture" id=3]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/characters/witchling/starfall_projectile/cubtato_witchling_magic_circle.png" type="Texture" id=4]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/materials/star_particles/star_soft_glow_material.tres" type="Material" id=5]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/characters/witchling/starfall_projectile/starfall_explosion_effect.tres" type="Resource" id=6]
+
+[sub_resource type="Gradient" id=1]
+colors = PoolColorArray( 1, 1, 1, 0.75, 1, 1, 1, 0 )
+
+[sub_resource type="Animation" id=2]
+resource_name = "RESET"
+length = 0.001
+step = 0.01
+tracks/0/type = "value"
+tracks/0/path = NodePath("MagicCircle:self_modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Sprite:self_modulate:a")
+tracks/1/interp = 1
+tracks/1/loop_wrap = false
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 0 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Sprite:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = false
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 0, -340 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Sprite:rotation_degrees")
+tracks/3/interp = 1
+tracks/3/loop_wrap = false
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ 0 ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Sprite/StarTrail:emitting")
+tracks/4/interp = 1
+tracks/4/loop_wrap = false
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ false ]
+}
+
+[sub_resource type="Animation" id=3]
+resource_name = "fall"
+length = 0.7
+step = 0.01
+tracks/0/type = "value"
+tracks/0/path = NodePath("MagicCircle:self_modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.24 ),
+"transitions": PoolRealArray( -2, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Sprite:self_modulate:a")
+tracks/1/interp = 1
+tracks/1/loop_wrap = false
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.24, 0.7 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 1,
+"values": [ 0, 1, 0 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Sprite:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = false
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 0.24, 0.7 ),
+"transitions": PoolRealArray( 1, 2, 1 ),
+"update": 0,
+"values": [ Vector2( 0, -340 ), Vector2( 0, -340 ), Vector2( 0, 0 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Sprite:rotation_degrees")
+tracks/3/interp = 1
+tracks/3/loop_wrap = false
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0, 0.24, 0.7 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 0, 0, 270 ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Sprite/StarTrail:emitting")
+tracks/4/interp = 1
+tracks/4/loop_wrap = false
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0, 0.24, 0.7 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 1,
+"values": [ false, true, false ]
+}
+
+[sub_resource type="Animation" id=4]
+resource_name = "impact"
+length = 0.38
+step = 0.01
+tracks/0/type = "value"
+tracks/0/path = NodePath("MagicCircle:self_modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.28 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Sprite:self_modulate:a")
+tracks/1/interp = 1
+tracks/1/loop_wrap = false
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 0 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Sprite:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = false
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 0, 0 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Sprite/StarTrail:emitting")
+tracks/3/interp = 1
+tracks/3/loop_wrap = false
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ false ]
+}
+
+[sub_resource type="CircleShape2D" id=5]
+resource_local_to_scene = true
+radius = 64.0
+
+[node name="StarWandProjectile" instance=ExtResource( 1 )]
+script = ExtResource( 2 )
+destroy_on_leaving_screen = false
+clear_material_when_pooled = false
+landing_scatter_radius = 44.0
+explosion_effect = null
+hitbox_enable_time = 0.56
+
+[node name="Sprite" parent="." index="0"]
+modulate = Color( 1, 1, 1, 0.819608 )
+self_modulate = Color( 1, 1, 1, 0 )
+material = ExtResource( 5 )
+position = Vector2( 0, -340 )
+scale = Vector2( 1.5, 1.5 )
+texture = ExtResource( 3 )
+
+[node name="StarTrail" type="CPUParticles2D" parent="Sprite" index="0"]
+show_behind_parent = true
+material = ExtResource( 5 )
+emitting = false
+amount = 10
+lifetime = 0.38
+lifetime_randomness = 0.22
+local_coords = false
+texture = ExtResource( 3 )
+emission_shape = 1
+emission_sphere_radius = 11.0
+direction = Vector2( 0, -1 )
+spread = 60.0
+gravity = Vector2( 0, 0 )
+initial_velocity = 52.0
+initial_velocity_random = 0.45
+angular_velocity = 155.0
+angular_velocity_random = 0.7
+angle_random = 1.0
+scale_amount_random = 1.0
+color_ramp = SubResource( 1 )
+
+[node name="Hitbox" parent="." index="1"]
+collision_layer = 8
+
+[node name="Collision" parent="Hitbox" index="0"]
+position = Vector2( 0, 0 )
+shape = SubResource( 5 )
+disabled = false
+
+[node name="AnimationPlayer" parent="." index="2"]
+playback_speed = 1.35
+anims/RESET = SubResource( 2 )
+anims/fall = SubResource( 3 )
+anims/impact = SubResource( 4 )
+
+[node name="MagicCircle" type="Sprite" parent="." index="3"]
+modulate = Color( 1, 1, 1, 0.819608 )
+self_modulate = Color( 1, 1, 1, 0 )
+show_behind_parent = true
+material = ExtResource( 5 )
+scale = Vector2( 2, 2 )
+texture = ExtResource( 4 )
+
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_AnimationPlayer_animation_finished"]
+
+[editable path="Hitbox"]

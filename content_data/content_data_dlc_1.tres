@@ -1,0 +1,20 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/loader/content_data.gd" type="Script" id=1]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content_data/item_sets/item_set_dlc_1.tres" type="Resource" id=2]
+
+[resource]
+script = ExtResource( 1 )
+item_set = ExtResource( 2 )
+starting_weapons = [  ]
+sets = [  ]
+upgrades = [  ]
+consumables = [  ]
+entities = [  ]
+effects = [  ]
+zones = [  ]
+bosses = [  ]
+scene_effect_behaviors = [  ]
+player_effect_behaviors = [  ]
+enemy_effect_behaviors = [  ]
+translations = [  ]

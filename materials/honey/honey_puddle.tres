@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=2]
+
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/materials/honey/honey_wave.shader" type="Shader" id=1]
+
+[resource]
+shader = ExtResource( 1 )
+shader_param/color_A = Color( 1, 0.807843, 0.235294, 0.701961 )
+shader_param/color_B = Color( 0.870588, 0.407843, 0, 0.701961 )
+shader_param/wave_speed = 0.3
+shader_param/wave_size = 1.0
+shader_param/wave_strength = 0.025

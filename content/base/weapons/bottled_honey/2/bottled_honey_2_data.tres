@@ -1,0 +1,35 @@
+[gd_resource type="Resource" load_steps=9 format=2]
+
+[ext_resource path="res://items/global/weapon_data.gd" type="Script" id=1]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/bottled_honey/art/cubtato_bottled_honey_icon.png" type="Texture" id=2]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/bottled_honey/2/bottled_honey_2_stats.tres" type="Resource" id=3]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/bottled_honey/effects/bottled_honey_2_effect_0.tres" type="Resource" id=4]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/bottled_honey/bottled_honey.tscn" type="PackedScene" id=5]
+[ext_resource path="res://items/sets/fire/fire_set_data.tres" type="Resource" id=6]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/bottled_honey/3/bottled_honey_3_data.tres" type="Resource" id=7]
+[ext_resource path="res://items/sets/explosive/explosive_set_data.tres" type="Resource" id=8]
+
+[resource]
+script = ExtResource( 1 )
+my_id = "weapon_cubtato_bottled_honey_2"
+unlocked_by_default = true
+can_be_looted = true
+icon = ExtResource( 2 )
+name = "WEAPON_CUBTATO_BOTTLED_HONEY"
+tier = 1
+value = 26
+effects = [ ExtResource( 4 ) ]
+tracking_text = ""
+is_lockable = true
+unlock_codex_descr_after_get_it = 1
+is_cursed = false
+curse_factor = 0.0
+is_meca = false
+is_mutant = false
+required_dlc_stat = ""
+weapon_id = "weapon_cubtato_bottled_honey"
+type = 1
+sets = [ ExtResource( 6 ), ExtResource( 8 ) ]
+scene = ExtResource( 5 )
+stats = ExtResource( 3 )
+upgrades_into = ExtResource( 7 )

@@ -1,0 +1,19 @@
+[remap]
+
+importer="texture_atlas"
+type="Texture"
+path="res://.import/cubtato_tree_projectile_shadow.png-5bd7e72e02f3892237c383d287a8bcda.res"
+group_file="res://entities/units/pet/bonk_dog/bonk_dog.png"
+valid=true
+[deps]
+
+
+source_file="res://mods-unpacked/Dbear-Cubtato/content/base/characters/teddy/tree_projectile/cubtato_tree_projectile_shadow.png"
+dest_files=[ "res://.import/cubtato_tree_projectile_shadow.png-5bd7e72e02f3892237c383d287a8bcda.res" ]
+
+[params]
+
+atlas_file="res://entities/units/pet/bonk_dog/bonk_dog.png"
+import_mode=0
+crop_to_region=false
+trim_alpha_border_from_region=true

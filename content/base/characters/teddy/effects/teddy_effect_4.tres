@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=2 format=2]
+
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/shared/effects/trees/temp_attack_speed_on_tree_cut_effect.gd" type="Script" id=1]
+
+[resource]
+script = ExtResource( 1 )
+key = "stat_attack_speed"
+text_key = "EFFECT_CUBTATO_TEMP_LOSE_STAT_WHEN_TREE_CUT"
+value = -5
+custom_key = "cubtato_temp_lose_stat_when_tree_cut"
+storage_method = 4
+effect_sign = 3
+custom_args = [  ]
+registration_type = 2
+arg_gradients = [  ]
+value2 = 3

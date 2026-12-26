@@ -1,0 +1,25 @@
+{
+	"name": "Cubtato",
+	"namespace": "Dbear",
+	"version_number": "0.1.0",
+	"description": "Cubtato: a little bear cub meets a potato. Base game and optional DLC content by Dbear.",
+	"website_url": "",
+	"dependencies": [],
+	"extra": {
+		"godot": {
+			"incompatibilities": [],
+			"optional_dependencies": [],
+			"load_before": [],
+			"authors": [
+				"Dbear"
+			],
+			"compatible_mod_loader_version": [
+				"6.2.3"
+			],
+			"compatible_game_version": [
+				"1.2.0.7"
+			],
+			"config_defaults": {}
+		}
+	}
+}

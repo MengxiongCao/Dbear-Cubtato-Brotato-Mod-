@@ -1,0 +1,32 @@
+[gd_resource type="Resource" load_steps=6 format=2]
+
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/bottled_honey/effects/honey_puddle_effect.gd" type="Script" id=1]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/bottled_honey/puddle/honey_puddle.tscn" type="PackedScene" id=2]
+[ext_resource path="res://items/global/custom_arg.gd" type="Script" id=3]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/bottled_honey/effects/honey_explosion.tres" type="Resource" id=4]
+
+[sub_resource type="Resource" id=1]
+script = ExtResource( 3 )
+arg_index = 1
+arg_sign = 2
+arg_value = 0
+arg_format = 0
+arg_key = ""
+
+[resource]
+script = ExtResource( 1 )
+key = ""
+text_key = "EFFECT_CUBTATO_HONEY_PUDDLE"
+value = 45
+custom_key = ""
+storage_method = 0
+effect_sign = 0
+custom_args = [ SubResource( 1 ) ]
+registration_type = 0
+arg_gradients = [  ]
+puddle_scene = ExtResource( 2 )
+puddle_lifetime = 2.5
+puddle_scale = 2.6
+explosion_damage = 26
+explosion_scaling = 1.5
+explosion_effect = ExtResource( 4 )

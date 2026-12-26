@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=5 format=2]
+
+[ext_resource path="res://global/update_data.gd" type="Script" id=1]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content_data/item_sets/item_set_base.tres" type="Resource" id=2]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content_data/item_sets/cubtato_item_set_icon.png" type="Texture" id=3]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content_data/item_sets/cubtato_title.png" type="Texture" id=4]
+
+[resource]
+script = ExtResource( 1 )
+id = "dbear_cubtato"
+name = "DBEAR_CUBTATO"
+item_set = ExtResource( 2 )
+update_type = 1
+icon = ExtResource( 3 )
+color = Color( 1, 1, 1, 1 )
+baner_logo = ExtResource( 4 )
