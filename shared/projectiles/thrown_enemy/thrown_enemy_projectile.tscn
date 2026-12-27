@@ -1,0 +1,107 @@
+[gd_scene load_steps=8 format=2]
+
+[ext_resource path="res://projectiles/player_projectile.tscn" type="PackedScene" id=1]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/shared/projectiles/thrown_enemy/thrown_enemy_projectile.gd" type="Script" id=2]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/bear_glove/art/bear_glove.png" type="Texture" id=3]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/characters/teddy/tree_projectile/cubtato_tree_projectile_shadow.png" type="Texture" id=4]
+
+[sub_resource type="CircleShape2D" id=1]
+radius = 24.0
+
+[sub_resource type="Animation" id=3]
+resource_name = "land"
+length = 0.08
+step = 0.01
+tracks/0/type = "method"
+tracks/0/path = NodePath(".")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0.08 ),
+"transitions": PoolRealArray( 1 ),
+"values": [ {
+"args": [  ],
+"method": "stop"
+} ]
+}
+
+[sub_resource type="Animation" id=2]
+resource_name = "throw"
+step = 0.01
+tracks/0/type = "bezier"
+tracks/0/path = NodePath("Sprite:position:y")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"points": PoolRealArray( -32, -0.166667, 0, 0.166667, -250, -407, -0.166667, 0, 0.166667, 0, -32, -0.166667, -250, 0.166667, 0 ),
+"times": PoolRealArray( 0, 0.5, 1 )
+}
+tracks/1/type = "bezier"
+tracks/1/path = NodePath("Hitbox:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = false
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"points": PoolRealArray( 0, -0.166667, 0, 0.166667, -250, -375, -0.166667, 0, 0.166667, 0, 0, -0.166667, -250, 0.166667, 0 ),
+"times": PoolRealArray( 0, 0.5, 1 )
+}
+tracks/2/type = "method"
+tracks/2/path = NodePath(".")
+tracks/2/interp = 1
+tracks/2/loop_wrap = false
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0.76, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"values": [ {
+"args": [  ],
+"method": "_open_impact_hitbox"
+}, {
+"args": [  ],
+"method": "_explode_on_impact"
+} ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Sprite:rotation_degrees")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 360.0 ]
+}
+
+[node name="ThrownEnemy" instance=ExtResource( 1 )]
+script = ExtResource( 2 )
+min_flight_time = 0.5
+max_flight_time = 1.0
+
+[node name="Sprite" parent="." index="0"]
+position = Vector2( 0, -32 )
+rotation = 12.5664
+texture = ExtResource( 3 )
+
+[node name="Collision" parent="Hitbox" index="0"]
+position = Vector2( 0, 0 )
+shape = SubResource( 1 )
+disabled = true
+
+[node name="AnimationPlayer" parent="." index="2"]
+playback_process_mode = 0
+anims/land = SubResource( 3 )
+anims/throw = SubResource( 2 )
+
+[node name="Shadow" type="Sprite" parent="." index="3"]
+show_behind_parent = true
+texture = ExtResource( 4 )
+
+[editable path="Hitbox"]

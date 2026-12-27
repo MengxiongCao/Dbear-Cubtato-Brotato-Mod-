@@ -1,4 +1,4 @@
-[gd_resource type="Resource" load_steps=12 format=2]
+[gd_resource type="Resource" load_steps=16 format=2]
 
 [ext_resource path="res://global/item_set_data.gd" type="Script" id=1]
 [ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/characters/teddy/teddy_data.tres" type="Resource" id=2]
@@ -11,12 +11,16 @@
 [ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/star_wand/2/star_wand_2_data.tres" type="Resource" id=9]
 [ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/star_wand/3/star_wand_3_data.tres" type="Resource" id=10]
 [ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/star_wand/4/star_wand_4_data.tres" type="Resource" id=11]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/bear_glove/1/bear_glove_1_data.tres" type="Resource" id=12]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/bear_glove/2/bear_glove_2_data.tres" type="Resource" id=13]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/bear_glove/3/bear_glove_3_data.tres" type="Resource" id=14]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/bear_glove/4/bear_glove_4_data.tres" type="Resource" id=15]
 
 [resource]
 script = ExtResource( 1 )
 my_id = "dbear_cubtato"
 items = [  ]
-weapons = [ ExtResource( 4 ), ExtResource( 5 ), ExtResource( 6 ), ExtResource( 7 ), ExtResource( 8 ), ExtResource( 9 ), ExtResource( 10 ), ExtResource( 11 ) ]
+weapons = [ ExtResource( 4 ), ExtResource( 5 ), ExtResource( 6 ), ExtResource( 7 ), ExtResource( 8 ), ExtResource( 9 ), ExtResource( 10 ), ExtResource( 11 ), ExtResource( 12 ), ExtResource( 13 ), ExtResource( 14 ), ExtResource( 15 ) ]
 stats = [  ]
 characters = [ ExtResource( 2 ), ExtResource( 3 ) ]
 challenges = [  ]

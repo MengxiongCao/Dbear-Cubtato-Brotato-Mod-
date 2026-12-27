@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/shared/effects/weapons/throw_enemy_on_overkill_effect.gd" type="Script" id=1]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/shared/effects/weapons/thrown_enemy_explosion_effect.tres" type="Resource" id=2]
+
+[resource]
+script = ExtResource( 1 )
+key = "stat_melee_damage"
+text_key = "EFFECT_CUBTATO_BEAR_GLOVE"
+value = 0
+custom_key = ""
+storage_method = 0
+effect_sign = 2
+custom_args = [  ]
+threshold_percent = 165
+ranged_scaling_percent = 35
+explosion_effect = ExtResource( 2 )

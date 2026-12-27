@@ -1,4 +1,4 @@
-[gd_resource type="Resource" load_steps=19 format=2]
+[gd_resource type="Resource" load_steps=20 format=2]
 
 [ext_resource path="res://mods-unpacked/Dbear-Cubtato/loader/content_loader.gd" type="Script" id=1]
 [ext_resource path="res://mods-unpacked/Dbear-Cubtato/extensions/run/progress_data.gd" type="Script" id=2]
@@ -18,7 +18,8 @@
 [ext_resource path="res://mods-unpacked/Dbear-Cubtato/extensions/ui/upgrades_ui_player_container.gd" type="Script" id=18]
 [ext_resource path="res://mods-unpacked/Dbear-Cubtato/extensions/ui/effect_line.gd" type="Script" id=19]
 [ext_resource path="res://mods-unpacked/Dbear-Cubtato/extensions/items/weapon_data.gd" type="Script" id=20]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/extensions/weapons/weapon.gd" type="Script" id=21]
 
 [resource]
 script = ExtResource( 1 )
-extension_scripts = [ ExtResource( 2 ), ExtResource( 3 ), ExtResource( 4 ), ExtResource( 5 ), ExtResource( 6 ), ExtResource( 7 ), ExtResource( 8 ), ExtResource( 9 ), ExtResource( 10 ), ExtResource( 11 ), ExtResource( 13 ), ExtResource( 14 ), ExtResource( 15 ), ExtResource( 16 ), ExtResource( 18 ), ExtResource( 19 ), ExtResource( 20 ) ]
+extension_scripts = [ ExtResource( 2 ), ExtResource( 3 ), ExtResource( 4 ), ExtResource( 5 ), ExtResource( 6 ), ExtResource( 7 ), ExtResource( 8 ), ExtResource( 9 ), ExtResource( 10 ), ExtResource( 11 ), ExtResource( 13 ), ExtResource( 14 ), ExtResource( 15 ), ExtResource( 16 ), ExtResource( 18 ), ExtResource( 19 ), ExtResource( 20 ), ExtResource( 21 ) ]

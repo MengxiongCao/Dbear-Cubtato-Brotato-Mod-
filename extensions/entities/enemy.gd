@@ -1,6 +1,7 @@
 extends "res://entities/units/enemies/enemy.gd"
 
 const CUBTATO_FIXED_DAMAGE: String = "cubtato_fixed_hit_damage"
+const CUBTATO_FULL_HIT_DAMAGE: String = "cubtato_full_hit_damage"
 
 var _cubtato_honey_sources: Dictionary = {}
 var _cubtato_honey_slow: float = 0.0
@@ -103,4 +104,8 @@ func get_damage_value(dmg_value: int, from_player_index: int, armor_applied := t
 		_damage_value_result.protected = false
 		_damage_value_result.armor_did_something = false
 		return _damage_value_result
-	return .get_damage_value(dmg_value, from_player_index, armor_applied, dodgeable, is_crit, hitbox, is_burning)
+	var result: GetDamageValueResult = .get_damage_value(dmg_value, from_player_index, armor_applied, dodgeable, is_crit, hitbox, is_burning)
+	# 保留这一击在护甲/闪避结算后的完整实际伤害，供溢出抛掷等通用武器效果判断。
+	if is_instance_valid(hitbox):
+		hitbox.set_meta(CUBTATO_FULL_HIT_DAMAGE, int(result.value))
+	return result
