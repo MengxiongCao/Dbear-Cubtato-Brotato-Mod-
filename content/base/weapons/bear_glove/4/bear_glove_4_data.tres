@@ -5,7 +5,7 @@
 [ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/bear_glove/4/bear_glove_4_stats.tres" type="Resource" id=3]
 [ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/bear_glove/effects/bear_glove_4_effect.tres" type="Resource" id=4]
 [ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/bear_glove/bear_glove.tscn" type="PackedScene" id=5]
-[ext_resource path="res://items/sets/primitive/primitive_set_data.tres" type="Resource" id=6]
+[ext_resource path="res://items/sets/unarmed/unarmed_set_data.tres" type="Resource" id=6]
 [ext_resource path="res://items/sets/heavy/heavy_set_data.tres" type="Resource" id=7]
 
 [resource]
