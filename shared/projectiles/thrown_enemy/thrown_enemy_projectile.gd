@@ -4,10 +4,10 @@ export(float, 0.1, 2.0) var min_flight_time: float = 0.5
 export(float, 0.1, 2.0) var max_flight_time: float = 1.0
 
 var cubtato_target: Node2D = null
+var cubtato_damage_tracking_key_hash: int = Keys.empty_hash
 var _landing: Vector2
 var _explosion: Resource
 var _explosion_damage: int
-var _scaling_stats: Array = []
 var _room: Node
 
 
@@ -15,7 +15,7 @@ func _cubtato_get_flight_time(distance: float) -> float:
 	return clamp(distance / max(1, _weapon_stats.projectile_speed), min_flight_time, max(min_flight_time, max_flight_time))
 
 
-func launch_enemy(enemy: Node2D, landing: Vector2, explosion: Resource, damage: int, room: Node, scaling_stats: Array = []) -> void:
+func launch_enemy(enemy: Node2D, landing: Vector2, explosion: Resource, damage: int, room: Node) -> void:
 	var target_move: Vector2 = Vector2.ZERO
 	if is_instance_valid(cubtato_target) and cubtato_target.has_method("get_move_input"):
 		target_move = cubtato_target.get_move_input()
@@ -34,7 +34,6 @@ func launch_enemy(enemy: Node2D, landing: Vector2, explosion: Resource, damage: 
 	_landing = predicted_landing
 	_explosion = explosion
 	_explosion_damage = damage
-	_scaling_stats = scaling_stats
 	_room = room
 	rotation = 0.0
 
@@ -77,12 +76,13 @@ func _explode_on_impact() -> void:
 	var args: Reference = WeaponServiceExplodeArgs.new()
 	args.pos = _landing
 	args.damage = _explosion_damage
-	args.scaling_stats = _scaling_stats
-	args.accuracy = 1.0
-	args.crit_chance = 0.0
-	args.crit_damage = 1.0
-	args.burning_data = null
+	args.scaling_stats = _weapon_stats.scaling_stats
+	args.accuracy = _weapon_stats.accuracy
+	args.crit_chance = _weapon_stats.crit_chance
+	args.crit_damage = _weapon_stats.crit_damage
+	args.burning_data = _weapon_stats.burning_data
 	args.from_player_index = player_index
+	args.damage_tracking_key_hash = cubtato_damage_tracking_key_hash
 	args.from = _hitbox.from if is_instance_valid(_hitbox.from) else null
 	args.ignored_objects = _room._entity_spawner.neutrals.duplicate()
 	WeaponService.cubtato_explode_owned(_explosion, args)

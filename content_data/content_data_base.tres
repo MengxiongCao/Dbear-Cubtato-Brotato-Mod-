@@ -1,4 +1,4 @@
-[gd_resource type="Resource" load_steps=40 format=2]
+[gd_resource type="Resource" load_steps=44 format=2]
 
 [ext_resource path="res://mods-unpacked/Dbear-Cubtato/loader/content_data.gd" type="Script" id=1]
 [ext_resource path="res://mods-unpacked/Dbear-Cubtato/content_data/item_sets/item_set_base.tres" type="Resource" id=2]
@@ -39,6 +39,10 @@
 [ext_resource path="res://items/characters/generalist/generalist_data.tres" type="Resource" id=37]
 [ext_resource path="res://items/characters/gladiator/gladiator_data.tres" type="Resource" id=38]
 [ext_resource path="res://items/characters/glutton/glutton_data.tres" type="Resource" id=39]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/bear_glove/effects/bear_glove_1_effect.tres" type="Resource" id=40]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/bear_glove/effects/bear_glove_2_effect.tres" type="Resource" id=41]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/bear_glove/effects/bear_glove_3_effect.tres" type="Resource" id=42]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/bear_glove/effects/bear_glove_4_effect.tres" type="Resource" id=43]
 
 [resource]
 script = ExtResource( 1 )
@@ -48,7 +52,7 @@ sets = [  ]
 upgrades = [  ]
 consumables = [  ]
 entities = [  ]
-effects = [ ExtResource( 5 ), ExtResource( 7 ), ExtResource( 8 ), ExtResource( 9 ), ExtResource( 10 ), ExtResource( 11 ), ExtResource( 12 ), ExtResource( 13 ), ExtResource( 14 ), ExtResource( 15 ), ExtResource( 16 ), ExtResource( 17 ) ]
+effects = [ ExtResource( 5 ), ExtResource( 7 ), ExtResource( 8 ), ExtResource( 9 ), ExtResource( 10 ), ExtResource( 11 ), ExtResource( 12 ), ExtResource( 13 ), ExtResource( 14 ), ExtResource( 15 ), ExtResource( 16 ), ExtResource( 17 ), ExtResource( 40 ), ExtResource( 41 ), ExtResource( 42 ), ExtResource( 43 ) ]
 zones = [  ]
 bosses = [  ]
 scene_effect_behaviors = [  ]
