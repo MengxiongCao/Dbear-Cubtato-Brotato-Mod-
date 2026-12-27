@@ -1,12 +1,15 @@
-[gd_resource type="Resource" load_steps=3 format=2]
+[gd_resource type="Resource" load_steps=6 format=2]
 
 [ext_resource path="res://mods-unpacked/Dbear-Cubtato/loader/content_data.gd" type="Script" id=1]
 [ext_resource path="res://mods-unpacked/Dbear-Cubtato/content_data/item_sets/item_set_dlc_1.tres" type="Resource" id=2]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/bear_glove/1/bear_glove_1_data.tres" type="Resource" id=3]
+[ext_resource path="res://dlcs/dlc_1/characters/diver/diver_data.tres" type="Resource" id=4]
+[ext_resource path="res://dlcs/dlc_1/characters/ogre/ogre_data.tres" type="Resource" id=5]
 
 [resource]
 script = ExtResource( 1 )
 item_set = ExtResource( 2 )
-starting_weapons = [  ]
+starting_weapons = [ [ ExtResource( 3 ), ExtResource( 4 ), ExtResource( 5 ) ] ]
 sets = [  ]
 upgrades = [  ]
 consumables = [  ]

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" load_steps=30 format=2]
+[gd_resource type="Resource" load_steps=40 format=2]
 
 [ext_resource path="res://mods-unpacked/Dbear-Cubtato/loader/content_data.gd" type="Script" id=1]
 [ext_resource path="res://mods-unpacked/Dbear-Cubtato/content_data/item_sets/item_set_base.tres" type="Resource" id=2]
@@ -29,11 +29,21 @@
 [ext_resource path="res://items/characters/droid/droid_data.tres" type="Resource" id=27]
 [ext_resource path="res://items/characters/time_shifter/time_shifter_data.tres" type="Resource" id=28]
 [ext_resource path="res://dlcs/dlc_1/characters/chef/chef_data.tres" type="Resource" id=29]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/weapons/bear_glove/1/bear_glove_1_data.tres" type="Resource" id=30]
+[ext_resource path="res://mods-unpacked/Dbear-Cubtato/content/base/characters/teddy/teddy_data.tres" type="Resource" id=31]
+[ext_resource path="res://items/characters/arsonist/arsonist_data.tres" type="Resource" id=32]
+[ext_resource path="res://items/characters/artificer/artificer_data.tres" type="Resource" id=33]
+[ext_resource path="res://items/characters/brawler/brawler_data.tres" type="Resource" id=34]
+[ext_resource path="res://items/characters/bull/bull_data.tres" type="Resource" id=35]
+[ext_resource path="res://items/characters/crazy/crazy_data.tres" type="Resource" id=36]
+[ext_resource path="res://items/characters/generalist/generalist_data.tres" type="Resource" id=37]
+[ext_resource path="res://items/characters/gladiator/gladiator_data.tres" type="Resource" id=38]
+[ext_resource path="res://items/characters/glutton/glutton_data.tres" type="Resource" id=39]
 
 [resource]
 script = ExtResource( 1 )
 item_set = ExtResource( 2 )
-starting_weapons = [ [ ExtResource( 18 ), ExtResource( 19 ), ExtResource( 25 ), ExtResource( 21 ), ExtResource( 28 ), ExtResource( 20 ), ExtResource( 24 ), ExtResource( 23 ), ExtResource( 26 ), ExtResource( 27 ), ExtResource( 22 ), ExtResource( 29 ) ] ]
+starting_weapons = [ [ ExtResource( 18 ), ExtResource( 19 ), ExtResource( 25 ), ExtResource( 21 ), ExtResource( 28 ), ExtResource( 20 ), ExtResource( 24 ), ExtResource( 23 ), ExtResource( 26 ), ExtResource( 27 ), ExtResource( 22 ), ExtResource( 29 ) ], [ ExtResource( 30 ), ExtResource( 31 ), ExtResource( 32 ), ExtResource( 33 ), ExtResource( 34 ), ExtResource( 35 ), ExtResource( 36 ), ExtResource( 37 ), ExtResource( 38 ), ExtResource( 39 ) ] ]
 sets = [  ]
 upgrades = [  ]
 consumables = [  ]
